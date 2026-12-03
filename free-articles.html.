@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Articles | Mohamed Osman Halable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Free Articles</h1>
+<p>By Mohamed Osman Halable</p>
+</header>
+
+<main>
+<h2>Free Research and Articles</h2>
+<p>Welcome to my free articles and research collection.</p>
+
+<ul>
+<li><a href="maqaal-1.html">Article 1</a></li>
+<li><a href="maqaal-2.html">Article 2</a></li>
+<li><a href="cilmi-baaris-1.html">Research 1</a></li>
+</ul>
+
+<a href="index.html">Back to Home</a>
+</main>
+
+</body>
+</html>
