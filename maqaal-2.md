@@ -1,0 +1,1 @@
+Taariikhda iyo Saamaynta Al-Shabaab ee Bartamaha Soomaaliya
