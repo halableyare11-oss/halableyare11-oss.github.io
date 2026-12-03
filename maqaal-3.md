@@ -1,1 +1,0 @@
-Nabad-dhisidda Soomaaliya: Caqabadaha iyo Fursadaha
