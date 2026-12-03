@@ -1,1 +1,0 @@
-Doorka Bulshada Soomaaliyeed ee La-dagaallanka Xagjirnimada Rabshadaha Wata
