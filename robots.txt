@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://halableyare11-oss.github.io/sitemap.xml
