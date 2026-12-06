@@ -1,3 +1,4 @@
+
 media:
   input: uploads
   output: /uploads
@@ -11,7 +12,7 @@ content:
     fields:
       - name: articles
         label: Articles
-        type: list
+        list: true
         fields:
           - name: title
             label: Cinwaanka maqaalka
