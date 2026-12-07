@@ -5,10 +5,12 @@
   try {
     const response = await fetch('data/articles.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('Could not load articles');
-    const articles = await response.json();
 
-    if (!Array.isArray(articles) || articles.length === 0) {
-      list.innerHTML = '<p class="article-empty">Maqaallo cusub dhawaan ayay soo bixi doonaan.</p>';
+    const data = await response.json();
+    const articles = Array.isArray(data.articles) ? data.articles : [];
+
+    if (articles.length === 0) {
+      list.innerHTML = '<p class="article-empty">New articles will appear here soon.</p>';
       return;
     }
 
@@ -45,11 +47,12 @@
       const link = document.createElement('a');
       link.className = 'text-link';
       link.href = `article.html?slug=${encodeURIComponent(article.slug || '')}`;
-      link.textContent = article.category === 'research' ? 'Read research' : 'Read article';
+      link.textContent = 'Read article';
       card.appendChild(link);
+
       list.appendChild(card);
     });
   } catch (error) {
-    list.innerHTML = '<p class="article-empty">Maqaalada hadda lama soo bandhigi karo. Fadlan mar kale isku day.</p>';
+    list.innerHTML = '<p class="article-empty">Articles cannot be displayed right now. Please try again.</p>';
   }
 })();
