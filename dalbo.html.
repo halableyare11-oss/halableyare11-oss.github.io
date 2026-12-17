@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dalbo Buugga | Halable Books</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 25px 15px;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+    .container {
+      max-width: 480px;
+      margin: 25px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 18px #00000012;
+    }
+    img {
+      width: 190px;
+      max-width: 80%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    h1 { font-size: 25px; margin: 10px 0; }
+    p { line-height: 1.7; color: #555; }
+    .price {
+      font-size: 27px;
+      font-weight: bold;
+      color: #176b45;
+      margin: 18px 0;
+    }
+    .button {
+      display: block;
+      padding: 15px;
+      margin: 13px 0;
+      border-radius: 8px;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .sifalo { background: #176b45; }
+    .whatsapp { background: #20a957; }
+    .note { font-size: 13px; }
+    footer { margin-top: 22px; font-size: 12px; color: #888; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <img src="book-cover.jpg" alt="Jaldka buugga Halgan iyo Hiil Shacab">
+
+    <h1>Halgan iyo Hiil Shacab</h1>
+
+    <p>
+      Buug uu qoray Aqoonyahan Maxamed Cusman Halable.
+      Ka dalbo nuqulka PDF-ga buugga.
+    </p>
+
+    <div class="price">$10 USD</div>
+
+    <a class="button sifalo"
+       href="https://sifalo.co/hfnx"
+       target="_blank" rel="noopener">
+      Iibso Buugga – Sifalo
+    </a>
+
+    <a class="button whatsapp"
+       href="https://wa.me/252616192209?text=Salaan%2C%20waxaan%20rabaa%20inaan%20dalbado%20buugga%20Halgan%20iyo%20Hiil%20Shacab."
+       target="_blank" rel="noopener">
+      WhatsApp – Dalbo Buugga
+    </a>
+
+    <p class="note">
+      Kadib markaad lacagta bixiso, WhatsApp nagala soo xiriir
+      si aan PDF-ga kuugu soo dirno.
+    </p>
+
+    <footer>© Halable Books & Research</footer>
+  </main>
+</body>
+</html>
